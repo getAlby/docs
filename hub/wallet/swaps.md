@@ -8,6 +8,8 @@ You can transfer bitcoin between your Alby Hub on-chain balance and your Alby Hu
 
 Alby Hub uses [SATS Routing](https://satsrouting.exchange/) as its swap provider.
 
+Support: [@SatsRoutingSupport](https://t.me/SatsRoutingSupport) on Telegram
+
 ## Overview:
 
 1. [Swap In](swaps.md#swap-in): Transfer funds from your on-chain balance to your lightning balance.

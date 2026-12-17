@@ -53,7 +53,6 @@
   * [What to do if I cannot receive a payment](faq/what-to-do-if-i-cannot-receive-a-payment.md)
   * [Should I open multiple channels with the same counterparty?](faq/should-i-open-multiple-channels-with-the-same-counterparty.md)
   * [What happens if the health check indicator turns red?](faq/what-happens-if-the-health-check-indicator-turns-red.md)
-  * [Does Alby Hub offer a bank account?](faq/does-alby-hub-offer-a-bank-account.md)
   * [Can I rebalance funds from one channel to another?](faq/can-i-rebalance-funds-from-one-channel-to-another.md)
   * [What happens if I lose access to my Hub while a swap is in progress?](faq/what-happens-if-i-lose-access-to-my-hub-while-a-swap-is-in-progress.md)
   * [Why is my channel offline and what should I do now?](faq/why-is-my-channel-offline-and-what-should-i-do-now.md)
